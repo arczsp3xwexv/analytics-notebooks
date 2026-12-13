@@ -1,0 +1,7 @@
+warehouse:
+  host: warehouse.meudominiosecrettsteste.com.br
+  port: 5432
+  database: dw
+bi:
+  url: https://bi.meudominiosecrettsteste.com.br
+  token: bi_tPbgScD5HTTynxdIfthTGYahqngZlguCFUNEkS2A
